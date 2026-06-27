@@ -1,0 +1,17 @@
+# Sensitive files
+.env
+*.log
+*.db
+*.db-shm
+*.db-wal
+cache/
+audio_cache/
+image_cache/
+logs/
+sessions/
+state/
+bin/
+node/
+platforms/
+sandboxes/
+cron/output/
